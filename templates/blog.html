@@ -1,11 +1,13 @@
 {% extends "base.html" %}
 
-{% block main_id %}blog{% endblock main_id %}
-
-{% block content %}
-    {{ section.content | safe }}
-    <p class="feeds">
-      Subscribe: <a href="{{ get_url(path="atom.xml") | safe }}">Atom</a> &middot; <a href="{{ get_url(path="rss.xml") | safe }}">RSS</a>{% if section.pages %} &middot; <a href="{{ get_url(path="tags") | safe }}">All tags</a>{% endif %}
+{% block content %}    
+{{ section.content | safe }}
+{% set atom_link = get_url(path="atom.xml") | safe %}
+{% set rss_link = get_url(path="rss.xml") | safe %}
+{% set tags_link = get_url(path="tags") | safe %}
+<p class="feeds">
+      Subscribe: <a href="{{ atom_link }}">Atom</a> &middot; <a href="{{ rss_link }}">RSS</a>
+      {% if section.pages %} &middot; <a href="{{ tags_link }}">All tags</a>{% endif %}
     </p>
     {% for post in section.pages %}
       <hr>

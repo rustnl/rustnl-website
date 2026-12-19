@@ -41,7 +41,7 @@
     </nav>
     <h1>{% block heading %}{{ entry.title or "RustNL" }}{% endblock heading %}</h1>
   </header>
-  <main id="{% block main_id %}{{ entry.slug or "home" }}{% endblock main_id %}">
+  <main{% if entry.extra?.main_class %} class="{{ entry.extra.main_class }}"{% endif %}>
     {% block content %}{% endblock content %}
   </main>
   <footer>

@@ -2,8 +2,6 @@
 
 {% block title %}<title>Blog posts tagged “{{ term.name }}” - RustNL</title>{% endblock title %}
 {% block heading %}Tagged “{{ term.name }}”{% endblock heading %}
-{% block main_id %}tag{% endblock main_id %}
-
 {% block content %}
     {% for post in term.pages %}
       {% if not loop.first %}<hr>{% endif %}

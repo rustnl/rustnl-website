@@ -8,7 +8,7 @@
   --color-yellow-400: #ffa700;
   --color-yellow-500: #e69601;
   --font-family: "Work Sans", sans-serif;
-  --font-size-scale: 1.333;
+  --font-size-scale: 1.2;
   --font-size-base: 1rem;
   --font-size-md: var(--font-size-base);
   --font-size-lg: calc(var(--font-size-md) * var(--font-size-scale));
@@ -16,12 +16,6 @@
   --font-size-2xl: calc(var(--font-size-xl) * var(--font-size-scale));
   --font-size-3xl: calc(var(--font-size-2xl) * var(--font-size-scale));
   --line-height-normal: 1.5;
-}
-
-@media (min-width: 75rem) {
-  :root {
-    --font-size-scale: 1.414;
-  }
 }
 
 main {
@@ -282,7 +276,7 @@ main p img {
   width: 100%;
 }
 
-#events p > a > img {
+main.events p > a > img {
   display: block;
   margin: 2rem auto;
 }
@@ -471,10 +465,12 @@ li:has(> .person) {
 }
 
 /* Blog */
+main article.post {
+  font-size: var(--font-size-md);
+}
 
 main code {
   font-family: "Source Code Pro", ui-monospace, monospace;
-  font-size: 0.9em;
 }
 
 main pre {
@@ -483,10 +479,6 @@ main pre {
   border-radius: 0.25rem;
   font-size: var(--font-size-md);
   line-height: 1.4;
-}
-
-main pre code {
-  font-size: inherit;
 }
 
 .feeds {
