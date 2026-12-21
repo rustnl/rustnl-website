@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
-    <article class="post">
+    <article class="post{% if page.taxonomies.tags and "report" in page.taxonomies.tags %} report{% endif %}">
       {% set post = page %}
       {% include "components/blogpost_meta.html" %}
       {{ page.content | safe }}

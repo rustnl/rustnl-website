@@ -473,6 +473,33 @@ main code {
   font-family: "Source Code Pro", ui-monospace, monospace;
 }
 
+main article.post table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin-block: 1rem 2rem;
+  font-variant-numeric: tabular-nums;
+  font-size: calc( var(--font-size-md) * 0.9 );
+}
+
+main article.post th,
+main article.post td {
+  padding: 0.4rem 0.75rem;
+  white-space: nowrap;
+}
+
+main article.post th {
+  vertical-align: bottom;
+  font-weight: 600;
+  border-bottom: 1px solid var(--color-black-500);
+}
+
+main article.post tbody tr + tr td {
+  border-top: 1px solid #ccc;
+}
+
 main pre {
   overflow-x: auto;
   padding: 1rem;
