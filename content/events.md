@@ -1,5 +1,8 @@
 +++
 title = "Events"
+
+[extra]
+main_class = "events"
 +++
 
 ## Events by RustNL
