@@ -9,8 +9,6 @@ tags = ["announcement"]
 
 [extra]
 # image = "/images/blog/example.png"  # Optional share image (og:image).
-# externalLink = "https://blog.rust-lang.org/..."  # Optional: list a post hosted elsewhere.
-# source = "Rust Blog"  # Name of the external site, shown with externalLink.
 +++
 
 This first paragraph is the summary shown on the blog overview page.
