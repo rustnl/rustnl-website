@@ -256,6 +256,10 @@ header::after {
   }
 }
 
+main a {
+  color: var(--color-black-500);
+}
+
 main hr {
   background: url(/images/stripes.svg) center / 100% auto no-repeat;
   border: 0;
@@ -469,6 +473,18 @@ main article.post {
   font-size: var(--font-size-md);
 }
 
+@media (min-width: 74rem) {
+  main article.post {
+    font-size: calc( ( var(--font-size-md) + var(--font-size-lg) ) / 2 );
+  }
+}
+
+main article.post hr,
+main article.post-card hr {
+  height: 2px;
+  margin-block: 1rem;
+}
+
 main code {
   font-family: "Source Code Pro", ui-monospace, monospace;
 }
@@ -486,7 +502,7 @@ main article.post table {
 
 main article.post th,
 main article.post td {
-  padding: 0.4rem 0.75rem;
+  padding: 0.4rem 0.5rem;
   white-space: nowrap;
 }
 
@@ -496,8 +512,20 @@ main article.post th {
   border-bottom: 1px solid var(--color-black-500);
 }
 
+main article.post h2,
+main article.post h3 {
+  margin-block-start: 1.75rem;
+  margin-block-end: 0.25rem;
+}
+
+
 main article.post tbody tr + tr td {
   border-top: 1px solid #ccc;
+}
+
+main article .report-legend {
+  font-size: smaller;
+  font-style: italic;
 }
 
 main pre {
