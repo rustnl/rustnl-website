@@ -1,7 +1,7 @@
 {#- Expects `post` to be set. -#}
 {% set post_link = post.extra.externalLink or post.path -%}
 <article class="post-card">
-  {% set no_tag_link = true %}
+  {% set no_tag = true %}
   {% include "components/blogpost_meta.html" %}
   <h2><a href="{{ post_link | safe }}">{{ post.title }}</a></h2>
   {% if post.summary -%}

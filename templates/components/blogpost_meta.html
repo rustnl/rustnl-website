@@ -1,4 +1,4 @@
-{#- Expects `post` to be set. Set `no_tag_link` to render tags as plain text. -#}
+{#- Expects `post` to be set. -#}
 <p class="post-meta">
   <time datetime="{{ post.date }}">{{ post.date | date(format="%B %-d, %Y") }}</time>
   {%- if post.authors %}
@@ -8,10 +8,9 @@
   <span class="post-source">via {{ post.extra.source }}</span>
   {%- endif %}
   {%- for tag in post.taxonomies.tags | default(value=[]) %}
-    {%- if no_tag_link %}
-  <span class="tag">{{ tag }}</span>
-    {%- else %}
+    {%- if not no_tag %}
   <a class="tag" href="{{ get_taxonomy_url(kind="tags", name=tag) | safe }}">{{ tag }}</a>
     {%- endif %}
   {%- endfor %}
 </p>
+<hr />
